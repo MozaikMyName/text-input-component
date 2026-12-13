@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <!-- [Delete this comment] This file is the main file for the challenge. For the most part, you should be editing this file. -->
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hero Section | GreatFrontEnd Projects</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- Basic Icons -->
+    <link href="https://cdn.boxicons.com/fonts4/4.0.0/basic/regular/400/boxicons.css" rel="stylesheet">
+    <!-- Filled Icons -->
+    <link href="https://cdn.boxicons.com/fonts4/4.0.0/filled/regular/400/boxicons-filled.css" rel="stylesheet">
+    <!-- Brand Icons (the v3 font) -->
+    <link href="https://cdn.boxicons.com/3.0.8/fonts/brands/boxicons-brands.min.css" rel="stylesheet">
+
+    <!-- Tailwind CDN allows you to use Tailwind classes immediately in your HTML without any installation steps. 
+      If you're not using Tailwind, you may delete the <script> -->
+    <!-- Get started on Tailwind: https://tailwindcss.com/docs/installation/play-cdn -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="icon" href="img/favicon.ico" sizes="any" />
+    <style>
+      /* You may write styles inside this <style> tag or within `css/style.css`. */
+    </style>
+  </head>
+  <body>
+    <!-- Add your site or application content here -->
+    <!-- <h1 class="text-5xl text-center font-semibold pt-20">
+      alooo
+    </h1> -->
+
+    <section>
+      <div class="box1">
+        <label for="email1">Email</label>
+        <div class="input-wrap">
+          <input type="email" id="email1" name="email1" placeholder="name@email.com" aria-describedby="hint1" aria-invalid="true">
+          <i class="bx bx-question-mark-circle"></i>
+        </div>
+        <p class="hint">This is a hint text.</p>
+      </div>
+      <div class="box2">
+        <label for="email2">Email</label>
+        <div class="input-wrap">
+          <i class="bx bx-envelope"></i>
+          <input type="email" id="email2" name="email2" placeholder="name@email.com" aria-describedby="hint2" aria-invalid="true">
+          <i class="bx bx-question-mark-circle"></i>
+        </div>
+        <p class="hint">This is a hint text.</p>
+      </div>
+      <div class="box3">
+        <label for="email3">Email</label>
+        <div class="input-wrap">
+          <input type="email" id="email3" name="email3" placeholder="name@email.com" aria-describedby="hint3" aria-invalid="true" disabled>
+          <i class="bx bx-question-mark-circle"></i>
+        </div>
+        <p class="hint">This is a hint text.</p>
+      </div>
+      <div class="box4 error">
+        <label for="email4">Email</label>
+        <div class="input-wrap">
+          <input type="email" id="email4" name="email4" value="name@email.com" aria-describedby="hint4" aria-invalid="true">
+          <i class="bx bx-question-mark-circle"></i>
+        </div>
+        <p class="hint">This is an error message.</p>
+      </div>
+    </section>
+
+    <!-- Attribute this challenge to yourself! -->
+    <div class="credits">
+      A challenge by
+      <a
+        href="https://www.greatfrontend.com/projects?ref=challenges"
+        target="_blank"
+        >GreatFrontEnd Projects</a
+      >. Built by
+      <a href="https://www.greatfrontend.com/u/your_username" target="_blank"
+        >Mozaik Putri</a
+      >.
+    </div>
+    <script src="js/index.js"></script>
+  </body>
+</html>
